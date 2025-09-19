@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Prime ROOZ</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #eee;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #000;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+    .burger {
+      font-size: 28px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .sidebar {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      right: 0;
+      background-color: #222;
+      overflow-x: hidden;
+      transition: 0.3s;
+      padding-top: 60px;
+      z-index: 999;
+    }
+    .sidebar a {
+      padding: 10px 20px;
+      text-decoration: none;
+      font-size: 18px;
+      color: #eee;
+      display: block;
+      transition: 0.2s;
+    }
+    .sidebar a:hover {
+      background: #333;
+    }
+    .sidebar .closebtn {
+      position: absolute;
+      top: 15px;
+      left: 20px;
+      font-size: 35px;
+      color: #eee;
+      cursor: pointer;
+    }
+    .whatsapp-btn {
+      margin: 20px;
+      padding: 12px;
+      background: #25D366;
+      color: white;
+      text-align: center;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      display: block;
+    }
+    .whatsapp-btn:hover {
+      background: #20b858;
+    }
+    .price-box {
+      background: #eee;
+      color: #111;
+      padding: 15px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .gallery {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.95);
+      justify-content: center;
+      align-items: center;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 80%;
+      border-radius: 10px;
+    }
+    .close, .prev, .next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: white;
+      font-size: 40px;
+      font-weight: bold;
+      cursor: pointer;
+      padding: 10px;
+      user-select: none;
+    }
+    .close {
+      top: 20px;
+      right: 30px;
+      font-size: 50px;
+      transform: none;
+    }
+    .prev { left: 30px; }
+    .next { right: 30px; }
+  </style>
+</head>
+<body>
+
+  <div id="mySidebar" class="sidebar">
+    <span class="closebtn" onclick="closeNav()">&times;</span>
+    <a class="whatsapp-btn" href="https://wa.me/201061837648" target="_blank">💬 تواصل عبر واتساب</a>
+  </div>
+
+  <header>
+    <h1>📷 Account Prime ROOZ</h1>
+    <span class="burger" onclick="openNav()">☰</span>
+  </header>
+
+  <div class="price-box">
+    💰 سعر الحساب: 7000 ألف جنيه – الدفع متاح عبر إنستاباي وفودافون كاش
+  </div>
+
+  <div class="gallery">
+    <!-- هنا كل ال 82 صورة -->
+    <img src="https://d.top4top.io/p_3549ud4ct1.jpg" alt="">
+    <img src="https://i.top4top.io/p_3549k1nw11.jpg" alt="">
+    <img src="https://g.top4top.io/p_3549a05s11.jpg" alt="">
+    <img src="https://j.top4top.io/p_3549ta94z1.jpg" alt="">
+    <img src="https://a.top4top.io/p_3549ciaw81.jpg" alt="">
+    <img src="https://c.top4top.io/p_3549gex431.jpg" alt="">
+    <img src="https://e.top4top.io/p_3549wqcwp1.jpg" alt="">
+    <img src="https://f.top4top.io/p_3549c6m181.jpg" alt="">
+    <img src="https://h.top4top.io/p_3549x1x0h1.jpg" alt="">
+    <img src="https://l.top4top.io/p_3549co0j81.jpg" alt="">
+    <img src="https://a.top4top.io/p_3549z0vuv1.jpg" alt="">
+    <img src="https://f.top4top.io/p_3549u4nfd1.jpg" alt="">
+    <img src="https://i.top4top.io/p_3549k9pbs1.jpg" alt="">
+    <img src="https://k.top4top.io/p_354951yq71.jpg" alt="">
+    <img src="https://d.top4top.io/p_3549yrva21.jpg" alt="">
+    <img src="https://f.top4top.io/p_3549rhwu51.jpg" alt="">
+    <img src="https://g.top4top.io/p_35498fvxb1.jpg" alt="">
+    <img src="https://k.top4top.io/p_35495zjjb1.jpg" alt="">
+    <img src="https://l.top4top.io/p_35496pk351.jpg" alt="">
+    <img src="https://b.top4top.io/p_3549omael1.jpg" alt="">
+    <img src="https://d.top4top.io/p_3549e2pbr1.jpg" alt="">
+    <img src="https://i.top4top.io/p_35490m2sd1.jpg" alt="">
+    <img src="https://a.top4top.io/p_3549bxbjn1.jpg" alt="">
+    <img src="https://d.top4top.io/p_3549v242b1.jpg" alt="">
+    <img src="https://k.top4top.io/p_3549mh9em1.jpg" alt="">
+    <img src="https://e.top4top.io/p_35498ez041.jpg" alt="">
+    <img src="https://f.top4top.io/p_3549st1bm1.jpg" alt="">
+    <img src="https://g.top4top.io/p_3549g979n1.jpg" alt="">
+    <img src="https://h.top4top.io/p_3549n5kkt1.jpg" alt="">
+    <img src="https://i.top4top.io/p_354945vcp1.jpg" alt="">
+    <img src="https://j.top4top.io/p_3549vlb3g1.jpg" alt="">
+    <img src="https://l.top4top.io/p_354955dfy1.jpg" alt="">
+    <img src="https://c.top4top.io/p_3549s5yzs1.jpg" alt="">
+    <img src="https://l.top4top.io/p_3549gal4q1.jpg" alt="">
+    <img src="https://c.top4top.io/p_3549vt1tr1.jpg" alt="">
+    <img src="https://e.top4top.io/p_3549dh86d1.jpg" alt="">
+    <img src="https://b.top4top.io/p_3549u46de1.jpg" alt="">
+    <img src="https://d.top4top.io/p_3549hkgod1.jpg" alt="">
+    <img src="https://e.top4top.io/p_3549649ia1.jpg" alt="">
+    <img src="https://f.top4top.io/p_3549jsxut1.jpg" alt="">
+    <img src="https://i.top4top.io/p_3549qg1en1.jpg" alt="">
+    <img src="https://j.top4top.io/p_35494t6me1.jpg" alt="">
+    <img src="https://l.top4top.io/p_35497gysb1.jpg" alt="">
+    <img src="https://a.top4top.io/p_35494h61z1.jpg" alt="">
+    <img src="https://c.top4top.io/p_3549nxh6u1.jpg" alt="">
+    <img src="https://e.top4top.io/p_3549sdca51.jpg" alt="">
+    <img src="https://f.top4top.io/p_3549tf1m61.jpg" alt="">
+    <img src="https://h.top4top.io/p_3549o27j61.jpg" alt="">
+    <img src="https://k.top4top.io/p_35493t9nr1.jpg" alt="">
+    <img src="https://g.top4top.io/p_3549lebdv1.jpg" alt="">
+    <img src="https://i.top4top.io/p_3549iw4e91.jpg" alt="">
+    <img src="https://k.top4top.io/p_354982tgl1.jpg" alt="">
+    <img src="https://a.top4top.io/p_354924rnf1.jpg" alt="">
+    <img src="https://c.top4top.io/p_3549tyl151.jpg" alt="">
+    <img src="https://d.top4top.io/p_3549zyfet1.jpg" alt="">
+    <img src="https://e.top4top.io/p_35497mk921.jpg" alt="">
+    <img src="https://f.top4top.io/p_3549v4ddg1.jpg" alt="">
+    <img src="https://h.top4top.io/p_3549lx4zy1.jpg" alt="">
+    <img src="https://j.top4top.io/p_3549or24v1.jpg" alt="">
+    <img src="https://l.top4top.io/p_35491titk1.jpg" alt="">
+    <img src="https://i.top4top.io/p_3549hw2n71.jpg" alt="">
+    <img src="https://j.top4top.io/p_3549okc4j1.jpg" alt="">
+    <img src="https://a.top4top.io/p_3549kqh2o1.jpg" alt="">
+    <img src="https://b.top4top.io/p_3549ikuq91.jpg" alt="">
+    <img src="https://d.top4top.io/p_3549d91081.jpg" alt="">
+    <img src="https://e.top4top.io/p_35497fcej1.jpg" alt="">
+    <img src="https://f.top4top.io/p_35492t0jc1.jpg" alt="">
+    <img src="https://g.top4top.io/p_3549ww7li1.jpg" alt="">
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <span class="close" id="closeBtn">&times;</span>
+    <span class="prev" id="prevBtn">&#10094;</span>
+    <img id="lightboxImg" src="">
+    <span class="next" id="nextBtn">&#10095;</span>
+  </div>
+
+  <script>
+    function openNav() { document.getElementById("mySidebar").style.width = "250px"; }
+    function closeNav() { document.getElementById("mySidebar").style.width = "0"; }
+
+    const images = document.querySelectorAll(".gallery img");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const closeBtn = document.getElementById("closeBtn");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    let currentIndex = 0;
+
+    images.forEach((img, index) => {
+      img.addEventListener("click", () => { currentIndex = index; showImage(); });
+    });
+
+    function showImage() {
+      lightbox.style.display = "flex";
+      lightboxImg.src = images[currentIndex].src;
+    }
+
+    closeBtn.addEventListener("click", () => { lightbox.style.display = "none"; });
+    nextBtn.addEventListener("click", () => { currentIndex = (currentIndex + 1) % images.length; showImage(); });
+    prevBtn.addEventListener("click", () => { currentIndex = (currentIndex - 1 + images.length) % images.length; showImage(); });
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) { lightbox.style.display = "none"; } });
+  </script>
+</body>
+</html>
